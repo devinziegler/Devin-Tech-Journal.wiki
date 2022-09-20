@@ -1,9 +1,9 @@
-Labs
+# Tech Journal
 
-Week Notes
+## Courses
 
- * Week 3 Notes
+* Sec-110
 
-Tech Journal
+* Sys-140
 
- * Notes
+
