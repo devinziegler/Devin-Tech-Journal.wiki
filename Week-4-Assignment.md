@@ -2,7 +2,19 @@ Assignment: Week 4 - Metasploit Framework
 
 In this lab we used a password list and Metasploit to brute force login through ssh.
 
- * Helpful Commands
+Keeping a system up to date is important for security. Once an exploit is found for a service version, the developers will release a new version fixing the vulnerability. Updating the system will install the new version making your system more secure. 
+
+ * Update commands
+```
+sudo apt update
+```
+ * `apt update` will download new library's to your system
+```
+sudo apt upgrade
+```
+ * `apt upgrade` will install those new library's completing the update process
+
+## Metasploit commands
 
 Opening the Metasploit shell
 ```
