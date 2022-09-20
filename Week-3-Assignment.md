@@ -14,10 +14,10 @@ ipconfig
 ```
 Running an nmap scan
 ```
-sudo nmap <system IP>
+sudo nmap <Nmap-Switch> <system IP>
 ```
 
-## Nmap Flags
+## Nmap Switches
 
  * TCP synth scan `-sS` will scan for open ports using the TCP proticol. This scan is fast and stealthy.
  * Select port scan `-p` will scan for port specified. You can also use `-p-` to scan all ports.
