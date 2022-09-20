@@ -1,6 +1,6 @@
 Assignment: Week 4 - Metasploit Framework 
 
-In this lab we used Metasploit to brute force login through ssh.
+In this lab we used a password list and Metasploit to brute force login through ssh.
 
  * Helpful Commands
 
@@ -22,8 +22,27 @@ select <exploit>
 ```
 Setting a parameter
 ```
-set <parameter>
+set <parameter> <parameter>
 ```
 ## Watching logs
 
-got to 
+Reading and understanding logs is a very important to understanding what is happening on your system. You can find the logs used in this lab in the `log` directory.
+
+The tail command is useful for showing recent activity in these logs. By default tail will print the last then lines of the log, meaning the newest events will be on the bottom.
+```
+tail <log-file>
+```
+## Example of log file
+![authlogSubmission](https://user-images.githubusercontent.com/113952618/191337063-00d1dce6-65a8-4ed6-862e-f7cf2abb5db8.png)
+
+ * The red arrow indicates the line where the brute force attack as successful. A successful connection was made through the ssh protocol. 
+## Example of successful exploit in msfconsole
+![sshSubmission](https://user-images.githubusercontent.com/113952618/191338354-6c522bb3-bf83-4cf7-a314-4aa4b50e889e.png)
+ * The red arrows above point to the username and password that were used to make the ssh connection
+
+
+
+
+
+  
+
