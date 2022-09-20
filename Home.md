@@ -2,7 +2,7 @@
 
 ## Courses
 
-[SEC-110-01](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Title)
+* [SEC-110-01](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Title)
 
 * Sys-140
 
