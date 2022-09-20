@@ -26,7 +26,7 @@ sudo nmap <system IP>
  * OS detection `-A`.
 
 ## Output
-when preforming a low level scan with Nmap the results will be the following
+when preforming a low level scan with Nmap the results could be the following
  * Time of scan.
  * Target IP.
  * Results from device ping.
