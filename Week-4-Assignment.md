@@ -40,7 +40,7 @@ set <parameter> <parameter>
 
 Reading and understanding logs is a very important to understanding what is happening on your system. You can find the logs used in this lab in the `log` directory.
 
-The tail command is useful for showing recent activity in these logs. By default tail will print the last then lines of the log, meaning the newest events will be on the bottom.
+The `tail` command is useful for showing recent activity in these logs. By default tail will print the last then lines of the log, meaning the newest events will be on the bottom.
 ```
 tail <log-file>
 ```
