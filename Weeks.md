@@ -6,5 +6,5 @@
 
  * [Week 4](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Week-4)
 
-* etc...
+ * Week 5
 
