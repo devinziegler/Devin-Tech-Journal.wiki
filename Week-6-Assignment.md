@@ -1,4 +1,4 @@
-Assignment: Week 5 - Using ncat to obtain a shell, exfiltrate data
+Assignment: Week 6 - Using ncat to obtain a shell, exfiltrate data
 
 In this lab we used ncat to start a listener on the target system. Then the attacking computer can connect to the target computer. 
 
