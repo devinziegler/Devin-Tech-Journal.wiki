@@ -16,6 +16,6 @@
 
  * [Week 9](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Week-9-Labs)
 
- * Week 10
+ * [Week 10 ](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Week-10-Lab)
 
  * Week 12
