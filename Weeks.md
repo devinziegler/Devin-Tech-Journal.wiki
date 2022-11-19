@@ -8,7 +8,7 @@
 
  * Week 5
 
- * [Week 6](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Week-6-Assignment)
+ * [Week 6](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Week-6-Labs)
 
  * Week 7
 
