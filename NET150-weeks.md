@@ -1,1 +1,1 @@
- * [Week 1](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/NET150-week-1)
+ * [Week 1](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Lab-1-1---Network-Connectivity-testing)
