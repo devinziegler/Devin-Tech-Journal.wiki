@@ -11,7 +11,7 @@ One problem I had during this assignment was installing a packet tracer. The fir
 
  * Use copper Straight-Through when wiring a pc to a switch. The cable should be connected to fast ethernet on the pc. The other end of the cable should be plugged into the corresponding fast ethernet port on the switch. When wiring two switches together, select copper Cross-Over cable. Connect the switches through the gigabit ethernet ports.
 
- ## How to assign a static IP in Packet Tracer
+ ## How to assign a static IP in Packet Tracer:
 
  * Select the pc you want to configure. Select config, then select fastethernet0. From there you can type the IP and Subnet Mask into the corresponding boxes. 
 
