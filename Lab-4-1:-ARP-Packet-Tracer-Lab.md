@@ -11,6 +11,15 @@ Assignment: LAB 4-1 - ARP Packet Tracer
 arp -a
 ```
  * This command will show the IP addresses of systems that the host has communicated with. 
+```
+enable
+```
+ * This command when used in the switch prompt, will enable admin mode. 
+
+```
+show mac-address-table
+```
+ * This command will show you the switches MAC table. The contents of this table are MACs and their corresponding ports.
 
 ## Final Ideas:
 
