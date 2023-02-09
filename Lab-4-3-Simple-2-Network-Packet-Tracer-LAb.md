@@ -20,4 +20,4 @@ no shutdown
 ```
 copy running-config startup-config
 ```
- * This command copys your current router config the startup config overriding the previous startup with your current. 
+ * This command copy's your current router config to the startup config.
