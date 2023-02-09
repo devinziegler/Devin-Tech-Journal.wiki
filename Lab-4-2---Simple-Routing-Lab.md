@@ -9,7 +9,7 @@ subnet mask
 ```
 default gateway
 ```
- * A default gateway is a device that can enable connection between networks. It can also connect multiple devices to the same subnet allowing the to communicate without a router. 
+ * A default gateway is a device that can enable connection between networks. It can also connect multiple devices to the same subnet allowing them to communicate without a router. 
 
  ### Set A default gateway on a workstation in Packet Tracer:
  * Click the system, go to settings, set gateway to static and type in the IP in the gateway box. 
