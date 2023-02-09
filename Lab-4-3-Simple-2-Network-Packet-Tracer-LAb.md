@@ -1,4 +1,5 @@
 Assignment: Build and observe communication in a simple network with two networks.
+ * The main ideas of this lab are to learn how to set up and configure a network, analyze the traffic flow of packets, and practice saving router configurations.
 
 ## Helpful Steps:
 
