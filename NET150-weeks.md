@@ -6,4 +6,4 @@
  * [Week 4-1](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Lab-4-1:-ARP-Packet-Tracer-Lab)
  * [Week 4-2](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Lab-4-2---Simple-Routing-Lab)
  * [Week 4-3](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Lab-4-3-Simple-2-Network-Packet-Tracer-LAb)
- * [Week 5 - 1](https://github.com/deivnziegler/Devin-Tech-Journal/wiki)
+ * [Week 5-1](https://github.com/deivnziegler/Devin-Tech-Journal/wiki)
