@@ -1,6 +1,9 @@
 Assignment:
 
- ## Helpful commands:
+ ## Helpful Commands:
+ ### Setting Up DHCP:
+ * 
+
 
 
  ## Helpful Steps:
