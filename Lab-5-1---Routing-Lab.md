@@ -2,7 +2,8 @@ Assignment: Build and configure a network in packet tracer and observe ICMP traf
 
  ## Problems Encountered:
  ### Hub connecting to sniffer:
-This issue completely stumped me. I was unable to get traffic between the hub and the sniffer. 
+This issue completely stumped me. I was unable to get traffic between the hub and the sniffer.
+ * I solved this issue by switching the cable type from straight through to cross over. 
 
  ## Helpful Commands:
  ### Setting Up DHCP:
