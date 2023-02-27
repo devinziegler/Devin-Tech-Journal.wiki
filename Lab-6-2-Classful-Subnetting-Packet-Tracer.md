@@ -15,3 +15,12 @@ This command puts you into the rip router config mode.
 network <networkIP>
 ```
 This command sets the network to your network address for the router.
+
+### Adding serial port:
+ * Go to physical on the router, turn off power, use module `NIM-2T`
+ * Make sure frequency's of the routers match 
+```
+clock rate <clockrate>
+```
+This command assigns the clock rate to the router (frequency).
+ * Connect routers together with serial DCE in the serial ports. 
