@@ -1,0 +1,20 @@
+Assignment: Using the chart from Deliverable 1 create the network from scratch.
+
+## Problems Encountered:
+### Packets not Leaving Router:
+ * I was able to fix this problem by updating the routing tables in both my routers. I initially had the routing tables in the wrong routers. 
+
+## Static Router Commands:
+### Static Routing allows multiple subnets to be routed through one router.
+```
+ip route <network address> <subnet> <next_hop_ip>
+```
+This command adds an entry to the routing table.
+
+## Tips and Tricks:
+### Make sure your router is compatible with your needs before configuration.
+ * Getting a new router after already configuring everything on and old one sucks. Make sure you use the correct device.  
+### Network Interface not showing up on router.
+ * Turn Router off.
+ * Add GLC-T module onto bottom left socket.
+ * Turn on router and the interface should show up when wiring.
