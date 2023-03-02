@@ -16,5 +16,5 @@ This command adds an entry to the routing table.
  * Getting a new router after already configuring everything on and old one sucks. Make sure you use the correct device.  
 ### Network Interface not showing up on router.
  * Turn Router off.
- * Add GLC-T module onto bottom left socket.
+ * Add GLC-T module onto bottom right socket.
  * Turn on router and the interface should show up when wiring.
