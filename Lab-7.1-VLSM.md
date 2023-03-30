@@ -5,9 +5,9 @@ Assignment: Using the chart from Deliverable 1 create the network from scratch.
  * I was able to fix this problem by updating the routing tables in both my routers. I initially had the routing tables in the wrong routers. 
 
 ## Static Router Commands:
-### Static Routing allows multiple subnets to be routed through one router.
+### Static routing allows for routes to be configured manually.
 ```
-ip route <network address> <subnet> <next_hop_ip>
+ip route <neighbor_network_address> <subnet> <next_hop_IP_address>
 ```
 This command adds an entry to the routing table.
 
