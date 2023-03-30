@@ -17,9 +17,10 @@ This command enables RIP version 2.
 network <network IP directly connected>
 ```
 This command adds the network directly connected to the router to the routing table.
-```
+
 network <network IP of router>
 ```
 This command adds the network IP of the router to the routing table. 
+### Troubleshooting Tips:
 
  * Make sure to use the correct network IPs in the routing table, as any other networks will not allow the router to properly route data. 
