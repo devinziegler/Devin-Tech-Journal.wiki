@@ -4,6 +4,10 @@ Assignment: Split a network into three, and connect the systems accordingly.
 ### Subnet IP calculations were off:
  * This was solved by going back to the google sheet and re-formatting the document
 
+## Classful Subnetting
+### Subnets:
+ * [CIDR Calculations](https://docs.google.com/spreadsheets/d/1POPAQ2S4fPW8mkwcYCCL65fJk1QV9G2FgpQ4H9-ok5s/edit?usp=sharing)
+
 ## Enabling RIP routing:
 ### RIP allows routers to advertise the systems in that subnet.
 ```
