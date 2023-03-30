@@ -3,7 +3,10 @@ Assignment: Using the chart from Deliverable 1 create the network from scratch.
 ## Problems Encountered:
 ### Packets not Leaving Router:
  * I was able to fix this problem by updating the routing tables in both my routers. I initially had the routing tables in the wrong routers. 
-
+ ### VLSM Calculations:
+ * Start by making a list of networks based on network requirements. 
+ * Determine the subnet mask.
+ * Make a table of addresses to verify VLSM configuration.
 ## Static Router Commands:
 ### Static routing allows for routes to be configured manually.
 ```
