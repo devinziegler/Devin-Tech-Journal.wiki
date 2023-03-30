@@ -4,7 +4,7 @@ Assignment: Split a network into three, and connect the systems accordingly.
 ### Subnet IP calculations were off:
  * This was solved by going back to the google sheet and re-formatting the document
 
-##Enabling RIP routing:
+## Enabling RIP routing:
 ### RIP allows routers to advertise the systems in that subnet.
 ```
 router rip
