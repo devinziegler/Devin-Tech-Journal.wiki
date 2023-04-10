@@ -11,3 +11,4 @@
  * [Week 7-1](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Lab-7.1-VLSM)
  * [Week 9-2](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Lab-9---2-Packet-Tracer---RIP-Lab)
  * [Week 11-1](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Lab-11-1:-VLANs-in-Packet-Tracer-Part-1)
+ * [Week 12-2](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/LAB12-2)
