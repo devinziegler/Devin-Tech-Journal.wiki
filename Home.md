@@ -12,4 +12,4 @@
 
 ## Courses Year Two Semester One
 
- * NET215
+ * [NET250](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/NET250-Weeks)
