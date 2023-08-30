@@ -14,4 +14,4 @@
 
  * [NET250](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/NET250-Weeks)
 
- * SYS255
+ * [SYS255](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/SYS255-Weeks)
