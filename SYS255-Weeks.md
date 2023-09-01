@@ -1,5 +1,5 @@
  * [Week 1](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/vCenter:-Remote-Access---Snapshot)
- * WEEK 2
+ * WEEK 1 LAB1
  * WEEK 3
  * WEEK 4
  * WEEK 5
