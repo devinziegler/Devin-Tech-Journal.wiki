@@ -44,6 +44,9 @@ tracert -h <max_num_hops> <target_system>
 The `tracert` command displays network path. Each hop is recorded and times are displayed. The `-h` switch is used to limit the max number of hops. 
 
 
+ ### Reflections:
+ * During this lab, I didn't seem to have any problems. I had set up routers / firewalls in packet tracer and the process was surprisingly similar. 
+
 
 
 
