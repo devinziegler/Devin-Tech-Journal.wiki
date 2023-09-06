@@ -1,6 +1,6 @@
  * [Week 1](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/vCenter:-Remote-Access---Snapshot)
  * [WEEK 1 LAB 1](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Lab-01-%E2%80%90-Virtual-Firewall-and-Windows-10-Configuration)
- * WEEK 3
+ * [WEEK 2 LAB 1](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Lab-02-%7C-DNS---ADDS-Role)
  * WEEK 4
  * WEEK 5
  * WEEK 6
