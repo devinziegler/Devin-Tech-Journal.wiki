@@ -1,5 +1,5 @@
  * WEEK 1
- * [WEEK2 Lab 2-1](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Lab-2-1:-Intro-to-Packet-Tracer-and-Deploying-Pinging-Devices)
+ * [WEEK2 Lab 2-1](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/LAB2%E2%80%901-Observation-Capture)
  * WEEK 3
  * WEEK 4
  * WEEK 5
