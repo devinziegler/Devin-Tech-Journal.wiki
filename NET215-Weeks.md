@@ -1,5 +1,5 @@
  * WEEK 1
- * WEEK 2
+ * [WEEK2 Lab 2](temp.edu)
  * WEEK 3
  * WEEK 4
  * WEEK 5
