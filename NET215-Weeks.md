@@ -1,5 +1,5 @@
  * WEEK 1
- * [WEEK2 Lab 2-1](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/LAB2%E2%80%901)
+ * [WEEK2 Lab 2-1](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Lab-2-2---Observing-LAN-Activity)
  * WEEK 3
  * WEEK 4
  * WEEK 5
