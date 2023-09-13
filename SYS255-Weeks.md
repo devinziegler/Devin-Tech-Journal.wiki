@@ -2,7 +2,7 @@
  * [WEEK 1 LAB 1](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Lab-01-%E2%80%90-Virtual-Firewall-and-Windows-10-Configuration)
  * [WEEK 2 LAB 1](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Lab-02-%7C-DNS---ADDS-Role)
  * [WEEK 2 LAB 2](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/A-Deeper-Look-at-DNS)
- * WEEK 5
+ * [WEEK 3 LAB 1](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Lab-03-%E2%80%90-Linux)
  * WEEK 6
  * WEEK 7
  * WEEK 8
