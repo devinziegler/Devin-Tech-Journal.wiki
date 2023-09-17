@@ -67,6 +67,18 @@ History:
 ```
 history
 ```
+Print tree:
+```
+tree
+```
+manual for a command:
+```
+man <target_command>
+```
+Show users logged into system:
+```
+users
+```
  ### Adding and modifying users:
  * Adding and modifying user using the CLI
 
