@@ -5,7 +5,7 @@
  * [Exploring-Broadcast-Domains](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/LAB-3-2---Exploring-Broadcast-Domains)
  * [ARP-Packet-Tracer-Lab](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Lab-4-1:-ARP-Packet-Tracer-Lab)
  * [Simple-Routing-Lab](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Lab-4-2---Simple-Routing-Lab)
- * [Network-Packet-Tracer-LAb](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Lab-4-3-Simple-2-Network-Packet-Tracer-LAb)
+ * [Simple 2 Network Packet Tracer Lab](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Lab-4-3-Simple-2-Network-Packet-Tracer-LAb)
  * [Routing-Lab](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Lab-5-1---Routing-Lab)
  * [Classful-Subnetting-Packet-Tracer](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Lab-6-2-Classful-Subnetting-Packet-Tracer)
  * [VLSM](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Lab-7.1-VLSM)
