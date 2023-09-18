@@ -11,4 +11,4 @@
  * [VLSM](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Lab-7.1-VLSM)
  * [Packet-Tracer-RIP-Lab](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Lab-9---2-Packet-Tracer---RIP-Lab)
  * [VLANs-in-Packet-Tracer-Part-1](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Lab-11-1:-VLANs-in-Packet-Tracer-Part-1)
- * [Week 12-2](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/LAB12-2)
+ * [Building a WLAN in Packet Tracer](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/LAB12-2)
