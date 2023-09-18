@@ -2,7 +2,7 @@
  * [Observation-Capture](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/LAB2%E2%80%901-Observation-Capture)
  * [ARP-Observation-Lab](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Lab-3%E2%80%901:-ARP-Observation-Lab)
  * [MAC-OUI-and-MAC-Spoofing-Lab](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Lab-3%E2%80%902:-MAC-OUI-and-MAC-Spoofing-Lab)
- * WEEK 5
+ * [Packet Tracer - Single Router Lab](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Packet-Tracer-Single-Router-Lab)
  * WEEK 6
  * WEEK 7
  * WEEK 8
