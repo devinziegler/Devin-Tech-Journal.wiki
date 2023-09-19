@@ -15,7 +15,7 @@ router rip
 ```
 
 ```
-network <networkIP>
+network <network_address>
 ```
 Sets the network/networks to be advertised. 
 
