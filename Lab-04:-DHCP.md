@@ -87,5 +87,6 @@ host <host_name> {
 }
 ```
 Looking at the changes in Wireshark, something interesting is happening. When the host IP is released, the same one is requested. Dhcp01 however, knows that another address is reserved for that workstation. The DHCP server offers the new IP THREE times before the workstation finally accepts the new IP address. 
+
 ![dhcp_wirehsark](https://github.com/deivnziegler/Devin-Tech-Journal/assets/113952618/910356c4-b317-4962-a080-2fbfa5d1dc78)
 
