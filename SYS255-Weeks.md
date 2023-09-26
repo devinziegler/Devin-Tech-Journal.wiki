@@ -3,7 +3,7 @@
  * [DNS - ADDS Role](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Lab-02-%7C-DNS---ADDS-Role)
  * [A Deeper Look At DNS](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/A-Deeper-Look-at-DNS)
  * [Linux](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Lab-03-%E2%80%90-Linux)
- * WEEK 6
+ * [DHCP](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Lab-04:-DHCP)
  * WEEK 7
  * WEEK 8
  * WEEK 9
