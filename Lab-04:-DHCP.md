@@ -90,3 +90,19 @@ Looking at the changes in Wireshark, something interesting is happening. When th
 
 ![dhcp_wirehsark](https://github.com/deivnziegler/Devin-Tech-Journal/assets/113952618/910356c4-b317-4962-a080-2fbfa5d1dc78)
 
+ #### Client Hardware Address Padding:
+
+In all packets of the DHCP process captured, there is client hardware address padding in the DHCP header. 
+
+![image](https://github.com/deivnziegler/Devin-Tech-Journal/assets/113952618/0daec0cf-b87d-4d2e-85fc-a87f647bbed1)
+
+The purpose of this padding is to insure proper alignment in the data fields. 
+
+ #### DHCP options:
+
+In every DHCP packet there are options that determine what it is. For example this is a `discover` packet with the corresponding option of `53`:
+
+![image](https://github.com/deivnziegler/Devin-Tech-Journal/assets/113952618/fc9eb0b1-3ee9-4f89-acfc-032826001664)
+
+
+
