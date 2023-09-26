@@ -76,6 +76,16 @@ command output should be success.
 
  ### DHCP Options:
  * These options can be added to the dhcpd.conf file and allow for some cool features.
- ####
+ #### Reserve IP:
+In order to reserve an IP address the host hardware address is needed. 
 
+The following changes can be made to `dhcpd.conf`:
+```
+host <host_name> {
+     hardware ethernet <host_mac>;
+     fixed-address <address_to_reserve>;
+}
+```
+Looking at the changes in Wireshark, something interesting is happening. When the host IP is released, the same one is requested. Dhcp01 however, knows that another address is reserved for that workstation. The DHCP server offers the new IP THREE times before the workstation finally accepts the new IP address. 
+![dhcp_wirehsark](https://github.com/deivnziegler/Devin-Tech-Journal/assets/113952618/910356c4-b317-4962-a080-2fbfa5d1dc78)
 
