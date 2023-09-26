@@ -104,5 +104,5 @@ In every DHCP packet there are options that determine what it is. For example th
 
 ![image](https://github.com/deivnziegler/Devin-Tech-Journal/assets/113952618/fc9eb0b1-3ee9-4f89-acfc-032826001664)
 
-
+A source to find out other options can be found [here](https://www.incognito.com/tutorials/dhcp-options-in-plain-english/#:~:text=For%20example%2C%20DHCPv4%20option%2053,included%20in%20the%20lists%20below.)
 
