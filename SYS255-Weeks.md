@@ -5,7 +5,7 @@
  * [Linux](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Lab-03-%E2%80%90-Linux)
  * [DHCP](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Lab-04:-DHCP)
  * [Linux File Permissions](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Linux-File-Permissions)
- * WEEK 8
+ * [Securing SSH]()
  * WEEK 9
  * WEEK 10
  * WEEK 11
