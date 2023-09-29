@@ -64,7 +64,7 @@ For Condensed general info / troubleshooting, [DHCP](https://github.com/deivnzie
  * Don't forget to allow service through firewall
 
  #### Group Policy:
-Lab Documentation for Group Policy can be found here: [Lab Documentation]() 
+Lab Documentation for Group Policy can be found here: [Lab Documentation](https://docs.google.com/document/d/1x9crY4B8ykKc1JTd3JYN8G-cKPt9YJsb_GH1wrTxhoo/edit#heading=h.qg0tbd3bytvz) 
 
 
 
