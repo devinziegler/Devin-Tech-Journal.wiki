@@ -2,8 +2,9 @@ Detailed layout of how I am going to complete the assessment and get a 100 super
 
 ### Configure Firewall:
 Firewall configuration can be found here:
-
 [Virtual Firewall Configuration](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Lab-01-%E2%80%90-Virtual-Firewall-and-Windows-10-Configuration)
+
+Lab Documentation can be found here: [Lab Documenation](https://docs.google.com/document/d/1-XcJ2gEjgBkTEluPB4NYKCjHchag2m1UZANIAqLSLMU/edit#heading=h.23gysb7e448l)
 
 #### General Guide:
  * Firewall needs two interfaces
@@ -44,8 +45,22 @@ The order of service configuration will go as follows:
  * Group Policy
 
 #### DNS + ADDS:
- Lab Documentation for ADDS can be found here: [Lab Documentation](https://docs.google.com/document/d/1p_SAaRlDF_noFukhFArUedUR1bblM1nifSaRPDSG1tY/edit#heading=h.2ijma45asmp2)
- For condensed general info tech [DSS ADDS Role](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Lab-02-%7C-DNS---ADDS-Role) Tech Journal
+ Lab Documentation for ADDS can be found here: [Lab Documentation](https://docs.google.com/document/d/1p_SAaRlDF_noFukhFArUedUR1bblM1nifSaRPDSG1tY/edit#heading=h.2ijma45asmp2).
+
+ For condensed general info [DSS ADDS Role](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Lab-02-%7C-DNS---ADDS-Role) Tech Journal.
+ * Reminder: DHCP can be configured while things are downloading for active directory. 
+ * DNS is super important, don't forget to add the proper zones. If hostname can't ping it is most likely DNS. 
+ * Make sure to use the Domain account in active directory NOT the local user. 
+
+ #### DHCP:
+ Lab Documentation for DHCP can be found here: [Lab Documentation](https://docs.google.com/document/d/1xNNudD7ch0pSXqaX4MQz4uvHGico4nzwpXnDekzWbws/edit#heading=h.qg0tbd3bytvz). 
+
+For Condensed general info / troubleshooting, [DHCP](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Lab-04:-DHCP) Tech Journal.
+ * If DHCPD service fails when restarting, there is an error with the `dhcpd.conf` file. 
+ * Don't forget to allow service through firewall
+
+ #### Group Policy:
+Lab Documentation for Group Policy can be found here: [Lab Documentation]() 
 
 
 
