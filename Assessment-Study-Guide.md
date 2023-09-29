@@ -1,4 +1,5 @@
 Detailed layout of how I am going to complete the assessment and get a 100 super easy. 
+
 Here is a diagram of the network so far:
 
 ![ziegler_lan_layout drawio](https://github.com/deivnziegler/Devin-Tech-Journal/assets/113952618/87cb9f76-fb06-4773-92b3-7dec765c4863)
