@@ -30,5 +30,12 @@ For now I will configure everything manually like wks. Make sure the servers int
  * Set Default Gateway
  * Set DNS
 
+ ### Configure Linux:
+This is the last system that I need on the network. Make sure interface is set to LAN.
+
+ #### Linux config:
+Detailed guide on how to set up Centos in terminal here: [Linux](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Lab-03-%E2%80%90-Linux)
+
+
 
 
