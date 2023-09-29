@@ -35,6 +35,17 @@ This is the last system that I need on the network. Make sure interface is set t
 
  #### Linux config:
 Detailed guide on how to set up Centos in terminal here: [Linux](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Lab-03-%E2%80%90-Linux)
+ * Remember to make new user - DONT USE ROOT FOR EVERYTHING
+
+ ### Configure services:
+The order of service configuration will go as follows:
+ * DNS + ADDS
+ * DHCP
+ * Group Policy
+
+#### DNS + ADDS:
+ Lab Documentation for ADDS can be found here: [Lab Documentation](https://docs.google.com/document/d/1p_SAaRlDF_noFukhFArUedUR1bblM1nifSaRPDSG1tY/edit#heading=h.2ijma45asmp2)
+ For condensed general info tech [DSS ADDS Role](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Lab-02-%7C-DNS---ADDS-Role) Tech Journal
 
 
 
