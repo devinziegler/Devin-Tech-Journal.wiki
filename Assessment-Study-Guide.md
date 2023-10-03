@@ -4,6 +4,8 @@ Here is a diagram of the network so far:
 
 ![ziegler_lan_layout drawio](https://github.com/deivnziegler/Devin-Tech-Journal/assets/113952618/87cb9f76-fb06-4773-92b3-7dec765c4863)
 
+Worked with Peyton On the Diagram
+
 ### Configure Firewall:
 Firewall configuration can be found here:
 [Virtual Firewall Configuration](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Lab-01-%E2%80%90-Virtual-Firewall-and-Windows-10-Configuration)
