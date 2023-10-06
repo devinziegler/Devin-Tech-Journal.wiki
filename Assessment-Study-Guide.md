@@ -2,7 +2,8 @@ Detailed layout of how I am going to complete the assessment and get a 100 super
 
 Here is a diagram of the network so far:
 
-![ziegler_lan_layout drawio](https://github.com/deivnziegler/Devin-Tech-Journal/assets/113952618/87cb9f76-fb06-4773-92b3-7dec765c4863)
+
+![ziegler_lan_layout](https://github.com/deivnziegler/Devin-Tech-Journal/assets/113952618/4649461f-a639-493b-aaae-e57b8a899bc1)
 
 Worked with Peyton On the Diagram
 
