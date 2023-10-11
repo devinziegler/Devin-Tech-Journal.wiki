@@ -7,7 +7,7 @@
  * [Linux File Permissions](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Linux-File-Permissions)
  * [Securing SSH](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Securing-SSH)
  * [Assessment Study Guide](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Assessment-Study-Guide)
- * WEEK 10
+ * [Server Core / Remote Administrator Tools]()
  * WEEK 11
  * WEEK 12
  * WEEK 13
