@@ -9,7 +9,7 @@
  * [Assessment Study Guide](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Assessment-Study-Guide)
  * [Server Core / Remote Administrator Tools](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Lab-Server-Core-&-Remote-Administrator-Tools)
  * [Apache Lab](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Apache-Lab)
- * WEEK 12
+ * [Linux - Windows Domain](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Joining-Linux-To-Domain)
  * WEEK 13
  * WEEK 14
  * WEEK 15
