@@ -8,7 +8,7 @@
  * [Securing SSH](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Securing-SSH)
  * [Assessment Study Guide](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Assessment-Study-Guide)
  * [Server Core / Remote Administrator Tools](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Lab-Server-Core-&-Remote-Administrator-Tools)
- * WEEK 11
+ * [Apache Lab](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Apache-Lab)
  * WEEK 12
  * WEEK 13
  * WEEK 14
