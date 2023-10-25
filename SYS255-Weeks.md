@@ -10,6 +10,6 @@
  * [Server Core / Remote Administrator Tools](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Lab-Server-Core-&-Remote-Administrator-Tools)
  * [Apache Lab](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Apache-Lab)
  * [Linux - Windows Domain](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Joining-Linux-To-Domain)
- * WEEK 13
+ * [Windows Core DHCP](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Windows-Core-DHCP)
  * WEEK 14
  * WEEK 15
