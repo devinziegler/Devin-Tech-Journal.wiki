@@ -16,7 +16,7 @@ This command will change file permissions to executable for the current user. To
 ```
 ./<scriptname.sh>
 ```
-The `./` is the executable. This is necessary when calling the script, although the executable can be run a different way using `bash <scriptname.sh>`
+The `./` flag specifies that the file is to be executed. This is necessary when calling the script, although the executable can be run a different way using `bash <scriptname.sh>`
 
 #### Piping:
 Piping is incredibly useful for filtering out anything that is not immediately needed. 
