@@ -11,5 +11,5 @@
  * [Apache Lab](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Apache-Lab)
  * [Linux - Windows Domain](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Joining-Linux-To-Domain)
  * [Windows Core DHCP](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Windows-Core-DHCP)
- * WEEK 14
+ * [Bash Scripting](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Bash-Scripting)
  * WEEK 15
