@@ -50,3 +50,37 @@ find / -type f -user bandit7 -group bandit6 -size 33c 2> /dev/null
 ```
 `/` means search whole operating system, type file, user bla bla `2> /dev/null` sends all permission denied entry's to fucking mars. 
  
+ #### Level 8:
+Seach a text document for an entry:
+```
+cat <file.txt> | grep <pattern>
+```
+concatenate the file, we will use a pipe to allow us to grep for the pattern, in this case it was millionth. 
+
+ #### Level 9:
+Fine a line in a text file that only occurs once:
+```
+cat <file.txt> | sort | uniq -u
+```
+Concatenate the file, pipe to sort which sorts the contents by alphabetical order, finally, pipe to `uniq -u` which displays only the un-repeated line.
+
+ #### Level 10:
+Find the password:
+```
+strings data.txt | grep =
+```
+The strings command will go through a file and display strings. I then pipe this into a grep with the patter = because we are given a hint that the password will be lead with equal signs. 
+
+ #### Level 11:
+decode a base64 string:
+```
+cat <file.txt> | base64 --decode
+```
+Concatenate the file, pipe to base64 command with decode flag. 
+
+ #### Level 12:
+Decode rot 13 string:
+```
+cat <file.txt> | tr '[a-z]' '[n-za-m]' | tr '[A-Z]' '[n-za-m]'
+```
+Concatenate the file, pipe to tr command. Display lowercase letter n-z and a-m. Pipe this to another `tr` command and do the same thing with capital letters. 
