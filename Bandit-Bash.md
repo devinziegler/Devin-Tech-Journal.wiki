@@ -84,3 +84,23 @@ Decode rot 13 string:
 cat <file.txt> | tr '[a-z]' '[n-za-m]' | tr '[A-Z]' '[n-za-m]'
 ```
 Concatenate the file, pipe to tr command. Display lowercase letter n-z and a-m. Pipe this to another `tr` command and do the same thing with capital letters. 
+
+ #### Level 13:
+gzip file:
+rename with `gz` extension:
+```
+mv <filename> <filename>.gz
+```
+bzip2 file:
+rename with `bz2` extension:
+```
+mv <filename> <filename>.bz2
+```
+Uncompressing with gzip and bzip2:
+```
+gzip -d <filename.gz>
+```
+```
+bzip2 -d <filename.bz2>
+```
+The -d flag forces decompression.
