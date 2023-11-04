@@ -104,3 +104,18 @@ gzip -d <filename.gz>
 bzip2 -d <filename.bz2>
 ```
 The -d flag forces decompression.
+
+ #### Level 14:
+ssh using private key:
+```
+ssh -i <private_key_file> -p 2220 bandit14@bandit.labs.overthewire.org
+```
+-i specifies that I am using a private key and uses the file sshkey.private as the parameter.
+
+ #### Level 15:
+Using Ncat for information transfer
+ * Password is stored in `/etc/bandit_pass/bandit14`
+```
+nc <ip_address> <port>
+```
+Use nc to establish the connection to the port 30000, the type the password.
