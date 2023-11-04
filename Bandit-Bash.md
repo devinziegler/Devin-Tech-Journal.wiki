@@ -119,3 +119,10 @@ Using Ncat for information transfer
 nc <ip_address> <port>
 ```
 Use nc to establish the connection to the port 30000, the type the password.
+
+ #### Level 16:
+Open a secure ssl connection with localhost on port 30001:
+```
+openssl s_client -connect localhost:30001
+```
+s_client allows me to act like a ssl client, -connect specifies that I will be connecting to my localhost on port 30001
