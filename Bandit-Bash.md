@@ -126,3 +126,37 @@ Open a secure ssl connection with localhost on port 30001:
 openssl s_client -connect localhost:30001
 ```
 s_client allows me to act like a ssl client, -connect specifies that I will be connecting to my localhost on port 30001
+
+
+ #### Level 17:
+scan ports for services:
+```
+nmap -p 31000-32000 -sV localhost
+```
+nmap scan with port range and service detection.
+
+Send password to port:
+```
+openssl s_client -connect localhost:<ssl_port>
+```
+
+ #### Level 18:
+compare a differences between text files:
+```
+diff <file1> <file2>
+```
+this will do a normal diff output
+
+
+ #### Level 19:
+scp transfer from remote to local:
+```
+scp -P 2220 bandit18@bandit.labs.overthewire.org:/home/bandit18/readme <directory_to_copy_to>
+```
+
+ #### Level 20:
+Use the script to execute:
+```
+./<script> cat /etc/bandit_pass/bandit20
+```
+./ Means we will be executing the I just cat the file using the file path. 
