@@ -165,3 +165,13 @@ Use the script to execute:
 ./<script> cat /etc/bandit_pass/bandit20
 ```
 ./ Means we will be executing the I just cat the file using the file path. 
+
+ #### Level 20-21
+Create an ncat listiner on a specified port and send current password:
+```
+echo <current_password> | nc -l <port>
+```
+connect to the port using the script
+```
+./<script_name> <port_to_connect_to>
+```
