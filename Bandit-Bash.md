@@ -144,6 +144,7 @@ Send password to port:
 ```
 openssl s_client -connect localhost:<ssl_port>
 ```
+Save this key to desktop
 
  #### Level 18:
 compare a differences between text files:
@@ -151,13 +152,14 @@ compare a differences between text files:
 diff <file1> <file2>
 ```
 this will do a normal diff output
-
+Copy password for later
 
  #### Level 19:
 scp transfer from remote to local:
 ```
 scp -P 2220 bandit18@bandit.labs.overthewire.org:/home/bandit18/readme <directory_to_copy_to>
 ```
+use level 18 password for this.
 
  #### Level 20:
 Use the script to execute:
