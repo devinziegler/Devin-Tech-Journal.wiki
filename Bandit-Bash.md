@@ -86,6 +86,11 @@ cat <file.txt> | tr '[a-z]' '[n-za-m]' | tr '[A-Z]' '[n-za-m]'
 Concatenate the file, pipe to tr command. Display lowercase letter n-z and a-m. Pipe this to another `tr` command and do the same thing with capital letters. 
 
  #### Level 13:
+Revert to text:
+```
+xxd -r <file_to_revert> <new_file>
+```
+`-r` flag specifies revert
 gzip file:
 rename with `gz` extension:
 ```
