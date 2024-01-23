@@ -42,3 +42,11 @@ I think we ended up with a management server at the end of the semester. However
 
 ![Another way to add server](https://learn-attachment.microsoft.com/api/attachments/21224-add-server1.png?platform=QnA)
 
+
+## Final Notes:
+
+Basically everything else in the lab was the same as last year, I will post resources to refresh your brain below. 
+
+ * [Adding Users To Active Directory & Making an Domain Admin](https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/understand-default-user-accounts)
+ * [DNS forward and reverse zones & records](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Lab-02-%7C-DNS---ADDS-Role)
+ * [Powershell Management Cmdlets](https://learn.microsoft.com/en-us/powershell/module/activedirectory/get-aduser?view=windowsserver2022-ps)
