@@ -2,7 +2,7 @@
 
 This lab was mainly a refresh of the the things from last year. This entry should serve as a reminder any time I need to look back on creating a new system or perhaps if I need to reset a system in the future. This entry will also serve as a failsafe just in case I lose track of any information about my environment.
 
- ## Knowledge Refresh:
+ ## Knowledge Refresh
 
 The current state of the environment look like this:
 
