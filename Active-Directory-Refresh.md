@@ -19,7 +19,7 @@ resources for setting up the firewall can be found:
 
  * [PfSense Entry](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Lab-01-%E2%80%90-Virtual-Firewall-and-Windows-10-Configuration)
 
-## Active Directory:
+## Active Directory
 
 The Active Directory machine is also a DNS server for our LAN. Before this time, we have used the GUI to setup active directory. A resource for this can be found below in from a previous entry:
 
@@ -43,7 +43,7 @@ I think we ended up with a management server at the end of the semester. However
 ![Another way to add server](https://learn-attachment.microsoft.com/api/attachments/21224-add-server1.png?platform=QnA)
 
 
-## Final Notes:
+## Final Notes
 
 Basically everything else in the lab was the same as last year, I will post resources to refresh your brain below. 
 
