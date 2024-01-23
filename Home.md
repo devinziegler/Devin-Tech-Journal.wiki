@@ -15,3 +15,9 @@
  * [NET215](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/NET215-Weeks)
 
  * [SYS255](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/SYS255-Weeks)
+
+ ## Courses Year Two Semester Two
+
+ * NET260
+
+ * SYS265
