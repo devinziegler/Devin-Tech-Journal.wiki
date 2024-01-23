@@ -38,6 +38,7 @@ This allows for the promotion of the server to domain controller. For more resou
 
 ## Management
 
-I think we ended up with a management server at the end of the semester. However, now we have a dedicated server. This is a system that is joined to the domain but not a domain controller. Servers can be added using the manage button in the top right of the server manager program. 
+I think we ended up with a management server at the end of the semester. However, now we have a dedicated server. This is a system that is joined to the domain but not a domain controller. Servers can be added using the manage button in the top right of the server manager program. This can also be done by right clicking the `all servers` tab on the left side as seen below.  
 
 ![Another way to add server](https://learn-attachment.microsoft.com/api/attachments/21224-add-server1.png?platform=QnA)
+
