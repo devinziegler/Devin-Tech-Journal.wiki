@@ -34,4 +34,10 @@ This command installs the features & tools needed for active directory to functi
 ```
 Install-ADDSForest -DomainName <domain.name>
 ```
-This allows for the promotion of the server to domain controller. For more resources the Microsoft website has documentation on Active Directory cmdlets. That can be found [here](https://learn.microsoft.com/en-us/troubleshoot/windows-server/identity/active-directory-overview) 
+This allows for the promotion of the server to domain controller. For more resources the Microsoft website has documentation on Active Directory cmdlets. That can be found [here.](https://learn.microsoft.com/en-us/troubleshoot/windows-server/identity/active-directory-overview) Some things I need a refresher on are creating users for AD using the terminal, as well as adding them to groups. 
+
+## Management
+
+I think we ended up with a management server at the end of the semester. However, now we have a dedicated server. This is a system that is joined to the domain but not a domain controller. Servers can be added using the manage button in the top right of the server manager program. 
+
+![test](C:\Users\chongan\Documents\Lab00)
