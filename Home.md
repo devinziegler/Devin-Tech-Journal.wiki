@@ -20,4 +20,4 @@
 
  * [NET260](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/SYS%E2%80%90265)
 
- * SYS265
+ * [SYS265](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/SYS265-Projects-and-Assignments)
