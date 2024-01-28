@@ -5,6 +5,7 @@ This lab I used SNMP services on my firewall, webserver, and active directory se
 ## Installing SNMP
 
 This will go over the installation process of SNMP on a centos7 machine. To install the package, run the following command:
+
 ```
 yum install net-snmp-utils
 ```
