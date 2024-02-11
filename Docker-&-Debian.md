@@ -13,3 +13,25 @@ To set a static IP we will need to edit the netplan config file here:
 ```
 Here is a resource to a good config that worked for me: [linuxconfig.org](https://linuxconfig.org/how-to-configure-static-ip-address-on-ubuntu-18-04-bionic-beaver-linux) I will also provide my example config in a snip below:
 ![tech_journal_example](https://github.com/deivnziegler/Devin-Tech-Journal/assets/113952618/9fe324dc-eaf9-480f-97d7-76aed3346e6e)
+
+
+ ## Installing Docker On Ubuntu
+This will give resources and general direction for installing docker in an Ubuntu terminal. 
+ * [Digital Ocean Install Instructions](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-on-ubuntu-20-04)
+Here is a resource for installing `Docker Compose`
+ * [Digital Ocean Docker Compose install instructions](https://www.digitalocean.com/community/tutorials/how-to-install-and-use-docker-compose-on-ubuntu-20-04) - This article is a little bit outdated as of Feb 11, 2024
+
+ ## Useful command for docker
+The `docker help` command is a good starting place
+```
+docker help
+```
+The `docker ps` command will list current containers
+```
+docke ps
+```
+The `docker run` command will run a command in a new container, it will also pull the image if not locally available. The command can also be used in junction with `--help`. This is useful for learning about the associated flags.  
+```
+docker run <OPTIONS> IMAGE <COMMAND> <ARG...>
+```
+
