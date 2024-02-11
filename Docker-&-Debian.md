@@ -35,3 +35,25 @@ The `docker run` command will run a command in a new container, it will also pul
 docker run <OPTIONS> IMAGE <COMMAND> <ARG...>
 ```
 
+ ## Docker & Wordpress
+We used docker to setup a Wordpress web server. The resouce used can be found here: [ndeloof - Github](https://github.com/docker/awesome-compose/tree/master/wordpress-mysql)
+The setup is pretty straight forward. To check that Compose has been installed, run the following command:
+```
+docker compose version
+```
+To bring your own image into a container, use the following command
+```
+docker compose up -d
+```
+To pause an image use the pause command
+```
+docker compose pause
+```
+To bring down all containers, use the following command
+```
+docker compose down
+```
+To bring down containers without data loss, use the stop command
+```
+docker compose stop
+```
