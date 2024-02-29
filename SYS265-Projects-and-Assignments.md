@@ -7,4 +7,4 @@ Links to individual journal articles for SEC265:
 
 [Docker & Ubuntu Documentation](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Docker-&-Debian)
 
-[Git & Linux SSH Script]()
+[Git & Linux SSH Script](https://github.com/devinziegler/Devin-Tech-Journal/wiki/Git-&-Linux-SSH-Script)
