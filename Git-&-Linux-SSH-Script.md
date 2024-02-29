@@ -46,4 +46,4 @@ In this lab, we used Github to share the public key from our web01 system. This 
  # Future use of GIT in this class
 Moving forward I see many uses for GIT. When faced with a new system in this class, I would normally have to set everything up manually. I would like to a make a sweet of scripts that I can use on any new machine once the system is networked. The first one I will tackle is going to be a user script. I will provide a link below:
 
-[User Creation Script]()
+[User Creation Script](https://github.com/devinziegler/Devin-Tech-Journal/blob/main/linux/centos7/make-user.sh)
