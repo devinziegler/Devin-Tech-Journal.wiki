@@ -10,4 +10,4 @@ Links to individual journal articles for SEC265:
 
 [Automation with Ansible](https://github.com/devinziegler/Devin-Tech-Journal/wiki/Automation-with-Ansible)
 
-[AD GPO & SW Deploy]()
+[AD GPO & SW Deploy](https://github.com/devinziegler/Devin-Tech-Journal/wiki/AD-GPO-&-SW-Deploy)
