@@ -2,7 +2,7 @@
 
 I will go over some cmdlets that are used in this lab. These will include:
  * `New-ADOrganizationalUnit` 
- * `Get-ADOrganizationalUnit
+ * `Get-ADOrganizationalUnit`
  * `Get-ADObject`
  * `Move-ADobject`
  * `Remove-ADOrganizationalUnit`
