@@ -9,3 +9,5 @@ Links to individual journal articles for SEC265:
 [Git & Linux SSH Script](https://github.com/devinziegler/Devin-Tech-Journal/wiki/Git-&-Linux-SSH-Script)
 
 [Automation with Ansible](https://github.com/devinziegler/Devin-Tech-Journal/wiki/Automation-with-Ansible)
+
+[AD GPO & SW Deploy]()
