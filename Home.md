@@ -18,6 +18,6 @@
 
  ## Courses Year Two Semester Two
 
- * [SEC260](https://github.com/devinziegler/Devin-Tech-Journal/wiki/Quiz-2-Study-Guide)
+ * [SEC260](https://github.com/devinziegler/Devin-Tech-Journal/wiki/SEC-260-Index)
 
  * [SYS265](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/SYS265-Projects-and-Assignments)
