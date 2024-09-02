@@ -24,6 +24,6 @@
 
  ## Courses Year Three Semester One
 
- * [SYS]()
+ * [NET]()
 
  * [CSI]()
