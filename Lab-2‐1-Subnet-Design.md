@@ -39,5 +39,16 @@ Enable routing on a layer 3 switch with the following command:
 ```
 ip routing
 ```
+```
+interface vlan <vlan#>
+```
+> Select the interface to configure
+
+### Assign an IP to the VLAN interface
+```
+ip address <ip_address> <subnet_mask>
+``` 
+> Configures the VLAN interface with the desired IP address
+
 
 
