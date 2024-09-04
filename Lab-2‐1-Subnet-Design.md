@@ -33,3 +33,11 @@ switchport trunk encapsulation dot1q
 switchport mode trunk
 ```
 > This command will enable trunking on the selected interface
+
+# Routing Between VLANS
+Enable routing on a layer 3 switch with the following command:
+```
+ip routing
+```
+
+
