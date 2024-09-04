@@ -11,6 +11,7 @@ $$/   $$/ $$$$$$$$/    $$/         $$$$$$/   $$$$$$/   $$$$$$/
 ```
  # Navigation 
  * [Packet Tracer CLI](https://github.com/devinziegler/Devin-Tech-Journal/wiki/Lab-2%E2%80%901-Subnet-Design)
+> Lab 2-1
                                                                 
                                                                 
                                                                 
