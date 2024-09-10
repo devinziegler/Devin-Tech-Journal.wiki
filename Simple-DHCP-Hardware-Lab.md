@@ -1,4 +1,4 @@
-# Simple DHCP Relay Lab
+
 ### Requirements
  * Router configured with two subnets 
  * Two client systems networked to the different subnets
