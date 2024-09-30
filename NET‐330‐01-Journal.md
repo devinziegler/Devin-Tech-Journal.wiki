@@ -16,7 +16,7 @@ $$/   $$/ $$$$$$$$/    $$/         $$$$$$/   $$$$$$/   $$$$$$/
  * [Simple DHCP Hardware Lab](https://github.com/devinziegler/Devin-Tech-Journal/wiki/Simple-DHCP-Hardware-Lab)
 > Lab 3-1
 
- * [Small Enterprise-Class Lab]()
+ * [Small Enterprise-Class Lab](https://github.com/devinziegler/Devin-Tech-Journal/wiki/Small-Enterprise-Class-Lab)
 > Lab 5-1
                                                                 
                                                                 
