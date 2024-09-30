@@ -19,7 +19,7 @@ $$/   $$/ $$$$$$$$/    $$/         $$$$$$/   $$$$$$/   $$$$$$/
  * [DHCP Server in PT](https://github.com/devinziegler/Devin-Tech-Journal/wiki/Lab-3%E2%80%903-DHCP-in-PT)
 > Lab 3-3
 
- * [Small Enterprise Class Lab]()
+ * [Small Enterprise Class Lab](https://github.com/devinziegler/Devin-Tech-Journal/wiki/Lab-4%E2%80%901)
 > Lab 4-1
 
  * [Network in PT](https://github.com/devinziegler/Devin-Tech-Journal/wiki/Small-Enterprise-Class-Lab)
