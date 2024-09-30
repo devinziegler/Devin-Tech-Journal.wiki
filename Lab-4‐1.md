@@ -6,11 +6,11 @@
 2. Open Putty on workstation
 3. Under Connection - Go to serial and enter the following:
 ```
-Serial Line to Connect: COM port from Step 1
-Bits per sec          : 9600
-Parity                : None
-Stop Bits             : 1
-Flow Control          : None
+Serial Line to Connect : COM port from Step 1
+Bits per sec           : 9600
+Parity                 : None
+Stop Bits              : 1
+Flow Control           : None
 ```
 4. Under Session - Select Serial and change the COM port to what is listed in step 1
 5. Click open
