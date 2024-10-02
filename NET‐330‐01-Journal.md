@@ -24,6 +24,9 @@ $$/   $$/ $$$$$$$$/    $$/         $$$$$$/   $$$$$$/   $$$$$$/
 
  * [Network in PT](https://github.com/devinziegler/Devin-Tech-Journal/wiki/Small-Enterprise-Class-Lab)
 > Lab 5-1
+
+ * [Nat Configuration - Static Nat]()
+> Lab 6-1
                                                                 
                                                                 
                                                                 
