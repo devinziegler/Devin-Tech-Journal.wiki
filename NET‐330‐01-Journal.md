@@ -27,6 +27,9 @@ $$/   $$/ $$$$$$$$/    $$/         $$$$$$/   $$$$$$/   $$$$$$/
 
  * [Nat Configuration - Static Nat]()
 > Lab 6-1
+
+ * [Nat Configuration - Pat]()
+> Lab 6-2
                                                                 
                                                                 
                                                                 
