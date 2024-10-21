@@ -28,7 +28,7 @@ $$/   $$/ $$$$$$$$/    $$/         $$$$$$/   $$$$$$/   $$$$$$/
  * [Nat Configuration - Static Nat](https://github.com/devinziegler/Devin-Tech-Journal/wiki/Lab-6%E2%80%901-NAT-Configuration-%E2%80%90-Static-NAT)
 > Lab 6-1
 
- * [Nat Configuration - Pat]()
+ * [Nat Configuration - Pat](https://github.com/devinziegler/Devin-Tech-Journal/wiki/Nat-Configuration-PAT)
 > Lab 6-2
                                                                 
                                                                 
