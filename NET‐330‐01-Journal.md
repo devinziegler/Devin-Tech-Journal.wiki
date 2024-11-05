@@ -31,7 +31,8 @@ $$/   $$/ $$$$$$$$/    $$/         $$$$$$/   $$$$$$/   $$$$$$/
  * [Nat Configuration - Pat](https://github.com/devinziegler/Devin-Tech-Journal/wiki/Nat-Configuration-PAT)
 > Lab 6-2
 
- * [Build a Network: Challenge 1]()
+ * [Build a Network: Challenge 1](https://github.com/devinziegler/Devin-Tech-Journal/wiki/Build-a-Netwokr-Challenge-1)
+> Lab 9-1
                                                                 
                                                                 
                                                                 
