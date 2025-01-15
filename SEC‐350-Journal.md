@@ -14,8 +14,8 @@
  * [vyOS Firewall](https://github.com/devinziegler/Devin-Tech-Journal/wiki/vyOS-Firewall-Setup-and-Commands)
  > Initial Firewall setup and useful commands
 
- * [Lab 1.1 Routing and DMZ]()
- > Journal for initial environment setup
+ * [Lab 1.1 Routing and DMZ](https://github.com/devinziegler/Devin-Tech-Journal/wiki/Lab-1.1-Routing-and-DMZ)
+ > Journal for initial environment setup as well as `rsyslog` setup
  
 
                                                                              
