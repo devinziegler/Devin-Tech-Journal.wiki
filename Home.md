@@ -30,4 +30,4 @@
 
  ## Courses Year Three Semester Two
 
- * [SEC]()
+ * [SEC-350](https://github.com/devinziegler/Devin-Tech-Journal/wiki/SEC%E2%80%90350-Journal)
