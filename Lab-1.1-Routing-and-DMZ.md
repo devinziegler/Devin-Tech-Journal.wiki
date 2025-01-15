@@ -81,7 +81,7 @@ $InputTCPServerRun 514
 
  3. Setup the client by first installing rsyslog using the given package manager. 
 
- 4. On the client, make a new config file in `/etc/rsyslog.d/<name>.conf and add the following line:
+ 4. On the client, make a new config file in `/etc/rsyslog.d/<name>.conf` and add the following line:
 
 ```
 user.notice @<log_server_address>
