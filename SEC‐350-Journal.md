@@ -11,7 +11,7 @@
 
  # Table Of Contents:
 
- * [vyOS Firewall]()
+ * [vyOS Firewall](https://github.com/devinziegler/Devin-Tech-Journal/wiki/vyOS-Firewall-Setup-and-Commands)
  > Initial Firewall setup and useful commands
 
  * [Lab 1.1 Routing and DMZ]()
