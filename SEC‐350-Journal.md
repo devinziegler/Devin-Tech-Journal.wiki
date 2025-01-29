@@ -17,7 +17,7 @@
  * [Lab 1.1 Routing and DMZ](https://github.com/devinziegler/Devin-Tech-Journal/wiki/Lab-1.1-Routing-and-DMZ)
  > Journal for initial environment setup as well as `rsyslog` setup
 
- * [Lab 2.1]()
+ * [Lab 2.1](https://github.com/devinziegler/Devin-Tech-Journal/wiki/Lab-2.1-Standardizing-on-Time)
  > journal for standardizing time zone on systems
 
  # IP Addresses Assignments:
