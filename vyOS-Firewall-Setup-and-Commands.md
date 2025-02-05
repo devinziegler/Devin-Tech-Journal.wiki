@@ -12,6 +12,17 @@ vyOS is a console based network appliance, it will work as the router in this en
 
  4. Showing your interfaces can be helpful, run `show interfaces` to see the current config. 
 
+ ### Changing Password for vyos user
+
+ 1. Make sure `configure` mode is active
+
+ 2. Run the following command to set a password for a specific user:
+```
+set system login user <username> authentication plaintext-password <password>
+```
+
+ 3. Make sure to `commit` and `save` changes.
+
  ## Assigning interfaces:
 
  1. Labeling interfaces is imperative to keeping track of which adapters correspond to each network. They can be labeled with the following: 
