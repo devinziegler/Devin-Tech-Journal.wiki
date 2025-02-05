@@ -20,7 +20,7 @@
  * [Lab 2.1](https://github.com/devinziegler/Devin-Tech-Journal/wiki/Lab-2.1-Standardizing-on-Time)
  > journal for standardizing time zone on systems
 
- * [Lab 2.2]()
+ * [Lab 2.2](https://github.com/devinziegler/Devin-Tech-Journal/wiki/Lab-2.2-%E2%80%90-Syslog-Organization)
  > journal for setting up mgmt01, ssh keys etc...
 
  # IP Addresses Assignments:
