@@ -20,6 +20,9 @@
  * [Lab 2.1](https://github.com/devinziegler/Devin-Tech-Journal/wiki/Lab-2.1-Standardizing-on-Time)
  > journal for standardizing time zone on systems
 
+ * [Lab 2.2]()
+ > journal for setting up mgmt01, ssh keys etc...
+
  # IP Addresses Assignments:
  |            10 |         fw01,edge01        |             |              | web01,nginx |    log01    |     jump    |        rw01,traveler       |     wks01     |    fw-mgmt   |              | mgmt01(linux) |  wazuh(mgmt)  | mgmt02(windows) |       ca      |
 |--------------:|:--------------------------:|:-----------:|:------------:|:-----------:|:-----------:|:-----------:|:--------------------------:|:-------------:|:------------:|:------------:|:-------------:|:-------------:|:---------------:|:-------------:|
