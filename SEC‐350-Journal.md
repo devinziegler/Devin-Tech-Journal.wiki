@@ -23,7 +23,7 @@
  * [Lab 2.2](https://github.com/devinziegler/Devin-Tech-Journal/wiki/Lab-2.2-%E2%80%90-Syslog-Organization)
  > journal for setting up mgmt01, ssh keys etc...
 
- * [Lab 3.2]()
+ * [Lab 3.2](https://github.com/devinziegler/Devin-Tech-Journal/wiki/Lab-3.2-Wazuh)
  > Journal for setting up wazuh (manager and agent)
 
  # IP Addresses Assignments:
