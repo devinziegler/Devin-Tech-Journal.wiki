@@ -66,4 +66,17 @@ set nat source rule 30 source address '172.16.200.0/28'
 set nat source rule 30 translation address 'masquerade'
 ```
 > Successful configurations will allow the MGMT network to access resources on WAN. 
- 
+
+## RIP routing
+
+Now that their are two firewalls in the network, it is important to not double NAT, instead use a routing protocol like RIP to advertise a network. Here is an example of how RIP is used on `fw01` to advertise the LAN network:
+```
+set protocols rip interface eth2
+set protocols rip network 172.16.50.0/29
+```
+
+RIP will also be used on the new firewall `fw-MGMT` to advertise MGMT network:
+```
+set protocols rip interface eth0
+set protocols rip network '172.16.200.0/28'
+```
