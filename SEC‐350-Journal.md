@@ -28,7 +28,8 @@
  * [Lab 3.2](https://github.com/devinziegler/Devin-Tech-Journal/wiki/Lab-3.2-Wazuh)
  > Journal for setting up wazuh (manager and agent)
 
- * [Lab 4.1]()
+ * [Lab 4.1](https://github.com/devinziegler/Devin-Tech-Journal/wiki/Vyos-Firewall-Rules-and-Troubleshooting)
+ > Journal for configuring and toubleshooting firewalls, zones, and rules
 
  # IP Addresses Assignments:
  |            10 |         fw01,edge01        |             |              | web01,nginx |    log01    |     jump    |        rw01,traveler       |     wks01     |    fw-mgmt   |              | mgmt01(linux) |  wazuh(mgmt)  | mgmt02(windows) |       ca      |
