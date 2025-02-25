@@ -58,5 +58,12 @@ After all setup is complete, the system should be able to ping resources on the 
 
 # Helpful commands (Future additions)
 
-
+Setting up NAT rules is mandatory for network communication. This is an example of `NAT Rule 30` used to connect MGMT to WAN:
+```
+set nat source rule 30 description 'NAT FROM MGMT to WAN'
+set nat source rule 30 outbound-interface 'eth0'
+set nat source rule 30 source address '172.16.200.0/28'
+set nat source rule 30 translation address 'masquerade'
+```
+> Successful configurations will allow the MGMT network to access resources on WAN. 
  
