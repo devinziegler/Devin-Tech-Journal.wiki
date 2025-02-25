@@ -11,7 +11,7 @@
 
  # Table Of Contents:
 
- ### See all relevant config files [here]()
+ ### See all relevant config files [here](https://github.com/devinziegler/Devin-Tech-Journal/tree/main/SEC-350)
 
  * [vyOS Firewall](https://github.com/devinziegler/Devin-Tech-Journal/wiki/vyOS-Firewall-Setup-and-Commands)
  > Initial Firewall setup and useful commands
