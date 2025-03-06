@@ -18,8 +18,8 @@
 
  * [vyOS Firewall](https://github.com/devinziegler/Devin-Tech-Journal/wiki/vyOS-Firewall-Setup-and-Commands)
  * [Lab 1.1 Routing and DMZ](https://github.com/devinziegler/Devin-Tech-Journal/wiki/Lab-1.1-Routing-and-DMZ)
- * [Lab 2.1](https://github.com/devinziegler/Devin-Tech-Journal/wiki/Lab-2.1-Standardizing-on-Time)
- * [Lab 2.2](https://github.com/devinziegler/Devin-Tech-Journal/wiki/Lab-2.2-%E2%80%90-Syslog-Organization)
+ * [Lab 2.1 Standardizing on Time](https://github.com/devinziegler/Devin-Tech-Journal/wiki/Lab-2.1-Standardizing-on-Time)
+ * [Lab 2.2 Syslog Organization](https://github.com/devinziegler/Devin-Tech-Journal/wiki/Lab-2.2-%E2%80%90-Syslog-Organization)
  * [Lab 3.2](https://github.com/devinziegler/Devin-Tech-Journal/wiki/Lab-3.2-Wazuh)
  * [Lab 4.1](https://github.com/devinziegler/Devin-Tech-Journal/wiki/Vyos-Firewall-Rules-and-Troubleshooting)
 
