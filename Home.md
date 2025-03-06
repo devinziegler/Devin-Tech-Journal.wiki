@@ -1,6 +1,6 @@
 # Tech Journal Wiki
 
-# Table of contents
+# 📖 Table of contents
 
  * [SEC-110-01](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/Weeks)
  * [NET150](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/NET150-weeks)
