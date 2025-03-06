@@ -9,30 +9,19 @@
  \______/ |________/ \______/                      \______/  \______/  \______/ 
 ```
 
- # Table Of Contents:
+ # 📖 Table Of Contents:
 
  **See all relevant config files [here](https://github.com/devinziegler/Devin-Tech-Journal/tree/main/SEC-350)**
+
 <details>
   <summary>All Journals for SEC - 350</summary>
-* test
-</details>
  * [vyOS Firewall](https://github.com/devinziegler/Devin-Tech-Journal/wiki/vyOS-Firewall-Setup-and-Commands)
- > Initial Firewall setup and useful commands
-
  * [Lab 1.1 Routing and DMZ](https://github.com/devinziegler/Devin-Tech-Journal/wiki/Lab-1.1-Routing-and-DMZ)
- > Journal for initial environment setup as well as `rsyslog` setup
-
  * [Lab 2.1](https://github.com/devinziegler/Devin-Tech-Journal/wiki/Lab-2.1-Standardizing-on-Time)
- > journal for standardizing time zone on systems
-
  * [Lab 2.2](https://github.com/devinziegler/Devin-Tech-Journal/wiki/Lab-2.2-%E2%80%90-Syslog-Organization)
- > journal for setting up mgmt01, ssh keys etc...
-
  * [Lab 3.2](https://github.com/devinziegler/Devin-Tech-Journal/wiki/Lab-3.2-Wazuh)
- > Journal for setting up wazuh (manager and agent)
-
  * [Lab 4.1](https://github.com/devinziegler/Devin-Tech-Journal/wiki/Vyos-Firewall-Rules-and-Troubleshooting)
- > Journal for configuring and toubleshooting firewalls, zones, and rules
+</details>
 
  # IP Addresses Assignments:
  |            10 |         fw01,edge01        |             |              | web01,nginx |    log01    |     jump    |        rw01,traveler       |     wks01     |    fw-mgmt   |              | mgmt01(linux) |  wazuh(mgmt)  | mgmt02(windows) |       ca      |
