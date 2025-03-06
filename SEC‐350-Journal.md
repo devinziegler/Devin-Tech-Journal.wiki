@@ -11,8 +11,6 @@
 
  # 📖 Table Of Contents:
 
- **See all relevant config files [here](https://github.com/devinziegler/Devin-Tech-Journal/tree/main/SEC-350)**
-
 <details>
   <summary>All Journals for SEC - 350</summary>
 
@@ -22,6 +20,8 @@
  * [Lab 2.2 Syslog Organization](https://github.com/devinziegler/Devin-Tech-Journal/wiki/Lab-2.2-%E2%80%90-Syslog-Organization)
  * [Lab 3.2 Wazuh](https://github.com/devinziegler/Devin-Tech-Journal/wiki/Lab-3.2-Wazuh)
  * [Lab 4.1 Firewall Rules and Troubleshooting](https://github.com/devinziegler/Devin-Tech-Journal/wiki/Vyos-Firewall-Rules-and-Troubleshooting)
+
+ *  📁 **See all relevant config files [here](https://github.com/devinziegler/Devin-Tech-Journal/tree/main/SEC-350)**
 
 </details>
 
