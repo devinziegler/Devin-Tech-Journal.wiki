@@ -16,6 +16,7 @@ set nat destination rule 10 translation port 80
  * Now that the rule is in place, any port 80 request to the WAN IP will be routed to the `web01`. This can be tested with a simple curl or wget. 
 
  **Port forwarding for SSH (WAN-to-DMZ)**
+
 Any ssh (port 22) traffic coming from WAN to the DMZ should be redirected to `jump`. This is done with another port forwarding rule:
 ```
 set nat destination rule 20 description "Forward SSH"
