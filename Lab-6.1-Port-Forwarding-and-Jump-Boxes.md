@@ -1,4 +1,4 @@
- ## Port Forwarding
+ ## 🔌Port Forwarding
 
 Port forwarding in this example will be used for forwarding any http traffic from WAN to our webserver. 
 
@@ -76,5 +76,21 @@ ssh-copy-id -i ~/.ssh/<pubkey> <user>@<hostname/ip>
  * [ssh-copy-id](https://www.ssh.com/academy/ssh/copy-id)
  * [Key transfer without ssh-copy-id](https://docs.oracle.com/en/operating-systems/oracle-linux/openssh/openssh-WorkingwithSSHKeyPairs.html#OLSSH-copy-public-key)
 
+ ### Logging in with SSH keys
+ * Once the public key has been transferred, the remote system can no use it for ssh. 
+```
+ssh -i .ssh/<pubkey> <username>@<hostname/ip>
+```
+ > You should not be prompted for a password instead a passkey - or nothing if the ssh agent has been configured for such 
+
+ **More information about ssh-agent can be found here**
+ * [SSH Agent Explained](https://smallstep.com/blog/ssh-agent-explained/) 
+
+ ## 🏢 Managing Jump with Wazuh
+
+ **To configure Jump to be a Wazuh agent, follow steps laid out in the following**
+ * [Wazuh Agent Registration](https://github.com/devinziegler/Devin-Tech-Journal/wiki/Lab-3.2-Wazuh#registering-wazuh-agent)
+
+ > Instead of running all commands on jump, pull the deb onto mgmt01, and transfer it to jump, then run the installation commands. 
 
 
