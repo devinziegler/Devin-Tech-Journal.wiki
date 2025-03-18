@@ -24,6 +24,13 @@
 
 </details>
 
+<details>
+   <summary>Applied Research Projects></summary>
+
+* [Project 1 - Applied Research Project - osquery]()
+
+</details>
+
  *  📁 **See all relevant config files [here](https://github.com/devinziegler/Devin-Tech-Journal/tree/main/SEC-350)**
 
  # IP Addresses Assignments:
