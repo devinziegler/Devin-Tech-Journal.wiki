@@ -25,7 +25,7 @@
 </details>
 
 <details>
-   <summary>Applied Research Projects></summary>
+   <summary>Applied Research Projects</summary>
 
 * [Project 1 - Applied Research Project - osquery]()
 
