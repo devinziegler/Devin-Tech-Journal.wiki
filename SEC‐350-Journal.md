@@ -27,7 +27,7 @@
 <details>
    <summary>Applied Research Projects</summary>
 
-* [Project 1 - Applied Research Project - osquery]()
+* [Project 1 - Applied Research Project - osquery](https://github.com/devinziegler/Devin-Tech-Journal/wiki/OSquery-Wiki)
 
 </details>
 
