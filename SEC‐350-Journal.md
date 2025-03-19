@@ -33,7 +33,7 @@
 
 <details>
    <summary>Assessment 1</summary>
- * [Assignment Prep]()
+ * [Assignment Prep](https://github.com/devinziegler/Devin-Tech-Journal/wiki/Assessment-Prep)
 
 </details>
 
