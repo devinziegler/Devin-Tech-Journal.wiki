@@ -31,6 +31,13 @@
 
 </details>
 
+<details>
+   <summary>Assessment 1</summary>
+ * Assignment Prep
+
+</details>
+
+
  *  📁 **See all relevant config files [here](https://github.com/devinziegler/Devin-Tech-Journal/tree/main/SEC-350)**
 
  # IP Addresses Assignments:
