@@ -1,8 +1,7 @@
 
  # Assessment Walkthrough
 
-
- ## 📖 Table of contents:
+## 📖 Table of contents:
  
 <details> 
    <summary>Systems and quick links</summary>
@@ -24,7 +23,6 @@
 | traveler | 10.0.17.47/24 | 10.0.17.2  | WAN     |
 
 </details>
-
 
 Traveler is a windows system now, not much configuration aside from networking is required.
 
@@ -52,7 +50,15 @@ All firewall configurations can be found here:
 General VyOS information can be found here:
  * [VyOS Firewall](https://github.com/devinziegler/Devin-Tech-Journal/wiki/vyOS-Firewall-Setup-and-Commands)
 
- # Nginx01
+**✅Steps for success**
+* Dont worry about firewall rules until after devices have connection
+* Routing / default routing
+* Nat
+* DNS forwarding
+* Rip
+* Firewall rules
+
+# Nginx01
 <details>
    <summary> Networking Table </summary>
 
@@ -60,21 +66,22 @@ General VyOS information can be found here:
 | -------- | -------------- | ------- |
 | nginx01  | 172.16.50.3/29 | DMZ     |
 
-</details
+</details>
 
 🕸️**Installing NGINX**
-1. Create firewall rule to allow temporary DMZ routing
-```
-set firewall name DMZ-to-WAN rule 999 action accept
-set firewall name DMZ-to-WAN rule 999 source address 172.16.50.3y
-```
-> Make sure this rule is deleted when complete
+1. Clone tech journal repo on mgmt01
+2. Revise and run nginx playbook
+3. Verify web connectivity
 
-2. 
+# DHCP01
+<details>
+   <summary> Networking Table </summary>
 
+| Hostname | IP Address     | Network |
+| -------- | -------------- | ------- |
+| dhcp01  | 172.16.50.3/24 | LAN     |
 
- # DHCP01
-
+</details>
 
 
 
