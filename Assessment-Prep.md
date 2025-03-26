@@ -51,7 +51,7 @@ General VyOS information can be found here:
  * [VyOS Firewall](https://github.com/devinziegler/Devin-Tech-Journal/wiki/vyOS-Firewall-Setup-and-Commands)
 
 **✅Steps for success**
-* Dont worry about firewall rules until after devices have connection
+* Don't worry about firewall rules until after devices have connection
 * Routing / default routing
 * Nat
 * DNS forwarding
@@ -79,9 +79,15 @@ General VyOS information can be found here:
 
 | Hostname | IP Address     | Network |
 | -------- | -------------- | ------- |
-| dhcp01  | 172.16.50.3/24 | LAN     |
+| dhcp01  | 172.16.50.??/24 | LAN     |
 
 </details>
+
+🌎**Installing DHCP**
+1. clone tech journal repo on mgmt01
+2. revise and run dhcp playbook
+3. Verify leases in logs and on wks01
+
 
 
 
