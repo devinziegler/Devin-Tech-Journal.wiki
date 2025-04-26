@@ -21,6 +21,7 @@
  * [Lab 3.2 Wazuh](https://github.com/devinziegler/Devin-Tech-Journal/wiki/Lab-3.2-Wazuh)
  * [Lab 4.1 Firewall Rules and Troubleshooting](https://github.com/devinziegler/Devin-Tech-Journal/wiki/Vyos-Firewall-Rules-and-Troubleshooting)
  * [Lab 6.1 Port Forwarding and Jump Boxes](https://github.com/devinziegler/Devin-Tech-Journal/wiki/Lab-6.1-Port-Forwarding-and-Jump-Boxes)
+ * [Lab 10.1 Wazuh - Windows Logging]()
 
 </details>
 
