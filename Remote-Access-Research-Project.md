@@ -24,7 +24,6 @@ PublicKey = <Server_Publickey>
 AllowedIPs = 172.16.200.11/32
 Endpoint = <edge01_WAN_interface_IP>
 ```
-> Raw config used in project here: [filetoadd](filetoadd)
 
 This is mostly it for the client configuration, the `PublicKey` for the server will need to be added after wireguard is installed on jump. 
 
@@ -50,7 +49,6 @@ PublicKey = <Client_PublicKey>
 AllowedIPs = 10.0.18.2/32
 Endpoint = 10.0.17.47:51820
 ```
-> Raw config used in project here: [FileToAdd](FileToAdd)
 
 The final step in confguring the VPN is to add the server public key into the client config.
 1. On Traveler Right click the new client tunnel and click edit
