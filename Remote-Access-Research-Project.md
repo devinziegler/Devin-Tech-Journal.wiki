@@ -102,7 +102,7 @@ wg-quick up wg0
 
 Test the connection connecting to mgmt01 via RDP:
 
-![ImageToAdd]()
+![deliverable_complete](https://github.com/user-attachments/assets/3d4b5b61-bcbd-4be9-ba40-41a82abace95)
 
 🧾**Sources Used**
 * [Wireguard Quickstart](https://www.wireguard.com/quickstart/)
