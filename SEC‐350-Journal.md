@@ -29,7 +29,7 @@
    <summary>Applied Research Projects</summary>
 
  * [Project 1 - Applied Research Project - osquery](https://github.com/devinziegler/Devin-Tech-Journal/wiki/OSquery-Wiki)
- * [Project 2 - Applied Research Project - Remote Access]()
+ * [Project 2 - Applied Research Project - Remote Access](https://github.com/devinziegler/Devin-Tech-Journal/wiki/Remote-Access-Research-Project)
 
 </details>
 
