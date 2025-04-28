@@ -25,7 +25,7 @@ AllowedIPs = 172.16.200.11/32
 Endpoint = <edge01_WAN_interface_IP>
 ```
 
-This is mostly it for the client configuration, the `PublicKey` for the server will need to be added after wireguard is installed on jump. 
+This is mostly it for the client configuration, the `PublicKey` for the server will need to be added after Wireguard is installed on jump. 
 
 ### Linux Installation (Server)
 1. Install Wireguard with the following command:
@@ -50,7 +50,7 @@ AllowedIPs = 10.0.18.2/32
 Endpoint = 10.0.17.47:51820
 ```
 
-The final step in confguring the VPN is to add the server public key into the client config.
+The final step in configuring the VPN is to add the server public key into the client config.
 1. On Traveler Right click the new client tunnel and click edit
 2. Edit the following with the server public key:
 ```ini
