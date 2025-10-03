@@ -9,8 +9,8 @@
 * **Configure Firewall & Management Systems**
 
 ## Current Network Diagram
-![Network Diagram](working_diagram1.png)
-> Diagram made in plantuml [here](network.plantuml)
+![Network Diagram](https://github.com/devinziegler/Devin-Tech-Journal/blob/main/SYS-350/working_diagram1.png)
+> Diagram made in plantuml [here](https://github.com/devinziegler/Devin-Tech-Journal/blob/main/SYS-350/network.plantuml)
 
 ## Accessing IPMI
 1. Put IPMI network address for micro in browser & log in with creds
@@ -54,4 +54,4 @@ DNS: 1.1.1.1
 2. Finish completing the firewall setup via web portal on 10.0.17.2
 
 **If everything goes right you should be able to ping IPs from MGMT**
-![Successful Ping](con_test.png)
+![Successful Ping](https://github.com/devinziegler/Devin-Tech-Journal/blob/main/SYS-350/con_test.png)
