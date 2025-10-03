@@ -31,7 +31,7 @@
 The first system we will want is a firewall for our virtual network. In this instance we are using `pfsense`.
 1. Create a vm from the pfsense ISO that was uploaded with the following config
 ```
-ther FreeBSD (64-bit) 12+
+Other FreeBSD (64-bit) 12+
 put this on datastore2!
 1cpu, 2GiB RAM, 8gb disk
 ```
