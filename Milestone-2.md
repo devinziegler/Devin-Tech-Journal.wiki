@@ -6,7 +6,7 @@
 * **Download and install AD on new windows VM**
 
 ## Current Network Diagram
-![Network Diagram](working_diagram1.png)
+![[Network Diagram](https://github.com/devinziegler/Devin-Tech-Journal/blob/main/out/SYS-350/network/FreemanNetwork.png)](working_diagram1.png)
 > Diagram made in plantuml [here](network.plantuml)
 
 ## Configuring Windows Server for Sysprep
