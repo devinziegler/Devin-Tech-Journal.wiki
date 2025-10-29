@@ -9,7 +9,7 @@
 * **Configure Firewall & Management Systems**
 
 ## Current Network Diagram
-![Network Diagram](https://github.com/devinziegler/Devin-Tech-Journal/blob/main/out/SYS-350/network/FreemanNetwork.png)
+![Network Diagram][(https://github.com/devinziegler/Devin-Tech-Journal/blob/main/out/SYS-350/network/FreemanNetwork.png](https://github.com/devinziegler/Devin-Tech-Journal/blob/main/SYS-350/out/SYS-350/FreemanNetwork.png))
 > Diagram made in plantuml [here](https://github.com/devinziegler/Devin-Tech-Journal/blob/main/SYS-350/network.plantuml)
 
 ## Accessing IPMI
