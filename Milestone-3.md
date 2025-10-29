@@ -46,7 +46,7 @@ firewall-cmd --permanent --add-service=http
 firewall-cmd --reload
 ```
 ## Configuring Ubuntu Server
-**Ubuntu networking is done through netplan, which we have done is the past,[here](https://github.com/devinziegler/Devin-Tech-Journal/wiki/Docker-&-Debian#ubuntu-network-configuration)**
+**Ubuntu networking is done through netplan, which we have done is the past, [here](https://github.com/devinziegler/Devin-Tech-Journal/wiki/Docker-&-Debian#ubuntu-network-configuration)**
 
 The full netplan file for this sytem can be found here: [backup01-netplan](https://github.com/devinziegler/Devin-Tech-Journal/blob/main/SYS-350/backup01/netplan.yaml)
 
