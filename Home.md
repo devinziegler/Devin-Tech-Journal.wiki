@@ -8,7 +8,7 @@
  * [SYS255](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/SYS255-Weeks)
  * [SEC260](https://github.com/devinziegler/Devin-Tech-Journal/wiki/SEC-260-Index)
  * [SYS265](https://github.com/deivnziegler/Devin-Tech-Journal/wiki/SYS265-Projects-and-Assignments)
- * [NET330](https://github.com/devinziegler/Devin-Tech-Journal/wiki/NET‐330‐01 Journal)
+ * [NET330](https://github.com/devinziegler/Devin-Tech-Journal/wiki/NET‐330‐01-Journal)
  * [SEC-350](https://github.com/devinziegler/Devin-Tech-Journal/wiki/SEC-350-Journal)
  * [SYS-360](https://github.com/devinziegler/Devin-Tech-Journal/wiki/SYS-360)
  * [SYS-350](https://github.com/devinziegler/Devin-Tech-Journal/wiki/SYS-350)
